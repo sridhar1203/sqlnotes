@@ -1,0 +1,9 @@
+*SQL – Day 2 | Topics Covered - 20/02/26*
+
+1) *Wildcard Usage:* Explored how wildcards help search for patterns in data using SQL queries.
+2) *Constraints:* Understood how constraints like PRIMARY KEY, UNIQUE, NOT NULL, CHECK and DEFAULT ensure data accuracy and integrity in tables.
+3) *Views:* Discussed how views simplify complex queries and provide a virtual table for easier data access.
+4) *Index:* Learned how indexes speed up data retrieval and improve query performance. Clustered Index and non clustered Index.
+5) *Temporary Tables:* Saw how temp tables are used for storing intermediate results during data processing.
+6) *Backup & Restore:* Covered methods to back up databases and restore them to prevent data loss. Backup - Differential backup and Full backup || OnPrem Backup vs Cloud(RDS).
+7) *Aggregate Functions:* Learned how to use COUNT, SUM, AVG, MIN and MAX to analyze data in tables (e.g., counting students, calculating total GPA, finding averages).
